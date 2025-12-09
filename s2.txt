@@ -1,0 +1,4 @@
+datatypes
+int float
+boolean,string
+complex numbers

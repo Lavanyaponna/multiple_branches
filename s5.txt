@@ -1,0 +1,4 @@
+python supports list datatype.
+insertion is preserved.
+duplicate objects are allowed.
+list is a mutable.
